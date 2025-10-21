@@ -1,0 +1,7 @@
+D:\home\guilherme_25347\Documents\Cores\bin\Debug\Cores.exe.config
+D:\home\guilherme_25347\Documents\Cores\bin\Debug\Cores.exe
+D:\home\guilherme_25347\Documents\Cores\bin\Debug\Cores.pdb
+D:\home\guilherme_25347\Documents\Cores\obj\Debug\Cores.csproj.AssemblyReference.cache
+D:\home\guilherme_25347\Documents\Cores\obj\Debug\Cores.csproj.CoreCompileInputs.cache
+D:\home\guilherme_25347\Documents\Cores\obj\Debug\Cores.exe
+D:\home\guilherme_25347\Documents\Cores\obj\Debug\Cores.pdb
